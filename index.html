@@ -121,9 +121,9 @@ footer a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--mut
 </section>
 
 <section class="section" id="shop">
-<div class="eyebrow">The Drop — 7 Designs</div>
-<h2>Seven hoodies. Seven designs.<br>Pick your favourite.</h2>
-<p class="lead">Seven designs, one drop. Pick the one that feels like you, then message us on WhatsApp to order it.</p>
+<div class="eyebrow">The Drop — 8 Designs</div>
+<h2>Eight hoodies. Eight designs.<br>Pick your favourite.</h2>
+<p class="lead">Eight designs, one drop. Pick the one that feels like you, then message us on WhatsApp to order it.</p>
 <div class="grid" id="grid"></div>
 </section>
 
@@ -132,7 +132,7 @@ footer a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--mut
 <div>
 <div class="eyebrow">About SYNDRO</div>
 <h2>Premium apparel.<br>Est. 2026.</h2>
-<p class="lead">SYNDRO is now open — a new premium apparel label from Rangpur, and this is our first drop. Seven hoodies, seven designs. Soft premium fabric, printed designs you won&rsquo;t find anywhere else — order on WhatsApp and get yours.</p>
+<p class="lead">SYNDRO is now open — a new premium apparel label from Rangpur, and this is our first drop. Eight hoodies, eight designs. Soft premium fabric, printed designs you won&rsquo;t find anywhere else — order on WhatsApp and get yours.</p>
 <p class="lead" style="margin-top:16px">We take orders right here on this page — pick a hoodie, tap Order on WhatsApp, and we deliver across Bangladesh. SYNDRO is the new name of Shorna Collection: same hoodies, sharper identity.</p>
 </div>
 <img src="assets/pandas.jpg" alt="SYNDRO hoodie — Pandas, White">
@@ -159,13 +159,14 @@ WhatsApp: <a href="https://wa.me/8801568642300" target="_blank" rel="noopener">+
 <script>
 const WA="8801568642300";
 const products=[
-{"name":"Coffee Time","detail":"Green","price":"৳699","img":"assets/coffee-time.jpg"},
-{"name":"Spider Web","detail":"Black","price":"৳699","img":"assets/spider-web.jpg"},
-{"name":"Butterfly","detail":"Brown","price":"৳699","img":"assets/butterfly.jpg"},
-{"name":"Teddy Bear","detail":"Green","price":"৳699","img":"assets/teddy-bear.jpg"},
-{"name":"White Spider","detail":"Black","price":"৳699","img":"assets/white-spider.jpg"},
-{"name":"Hibiscus","detail":"Black","price":"৳699","img":"assets/hibiscus.jpg"},
-{"name":"Pandas","detail":"White","price":"৳699","img":"assets/pandas.jpg"}];
+{"name":"Coffee Time","detail":"Green","price":"৳769","img":"assets/coffee-time.jpg"},
+{"name":"Spider Web","detail":"Black","price":"৳849","img":"assets/spider-web.jpg"},
+{"name":"Butterfly","detail":"Brown","price":"৳789","img":"assets/butterfly.jpg"},
+{"name":"Teddy Bear","detail":"Green","price":"৳759","img":"assets/teddy-bear.jpg"},
+{"name":"White Spider","detail":"Black","price":"৳839","img":"assets/white-spider.jpg"},
+{"name":"Hibiscus","detail":"Black","price":"৳829","img":"assets/hibiscus.jpg"},
+{"name":"Pandas","detail":"White","price":"৳809","img":"assets/pandas.jpg"},
+{"name":"Boba Cat","detail":"Green","price":"৳749","img":"assets/boba-cat.jpg"}];
 function waLink(p){return "https://wa.me/"+WA+"?text="+encodeURIComponent("Hi SYNDRO! I want this hoodie: "+p.name+" ("+p.detail+") — "+p.price+". Please confirm my order.")}
 /* shop grid, built from the same products */
 const grid=document.querySelector('#grid');
